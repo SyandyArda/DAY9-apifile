@@ -1,0 +1,20 @@
+const path = require('path');
+
+/**
+ * File konfigurasi ini memberi tahu sequelize-cli
+ * di mana menemukan direktori untuk konfigurasi,
+ * model, migrasi, dan seeder.
+ */
+module.exports = {
+  // Path ke file konfigurasi database utama
+  'config': path.resolve('config', 'config.js'),
+  
+  // Path ke direktori tempat model Anda (seperti komik.js) berada
+  'models-path': path.resolve('models'),
+  
+  // Path untuk file seeder (data awal)
+  'seeders-path': path.resolve('seeders'),
+  
+  // Path untuk file migrasi (perubahan skema database)
+  'migrations-path': path.resolve('migrations')
+};
